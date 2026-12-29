@@ -1,0 +1,22 @@
+# Private biometric templates & local vault
+AEGIS_SECURE_VAULT/
+*.npy
+*.npz
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / local environment configs
+.env
