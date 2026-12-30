@@ -1,0 +1,58 @@
+A.E.G.I.S. — ECG-BASED BIOMETRIC AUTHENTICATION SYSTEM
+Overview & Usage Guide
+
+============================================================
+1. WHAT IS A.E.G.I.S.?
+============================================================
+A.E.G.I.S. is an offline, ECG-based biometric authentication 
+system engineered for commercial retail hardware. Instead of 
+traditional passwords or fingerprints, it verifies a user's 
+identity using their unique cardiac electrical signature, 
+providing built-in (intrinsic) liveness detection.
+
+============================================================
+2. HARDWARE & SOFTWARE COMPONENTS
+============================================================
+- Microcontroller: ESP32
+- Biometric Sensor: AD8232 Single-Lead Heart Rate Monitor
+- Custom Electrodes: Polished ACR copper pipes fabricated 
+  as durable, non-clinical dry electrodes
+- Security Engine: Python (Real-time Digital Signal 
+  Processing & Identity Matching)
+
+============================================================
+3. HOW THE SYSTEM WORKS
+============================================================
+
+Step 1: Signal Acquisition
+   - The user holds the custom polished ACR copper pipe 
+     dry-electrodes.
+   - The AD8232 sensor captures the raw analog ECG signal, 
+     which is digitized and transmitted by the ESP32.
+
+Step 2: Real-Time Signal Processing (Python)
+   - The Python security engine receives the incoming data 
+     stream.
+   - A 2nd-order Butterworth bandpass filter removes baseline 
+     wander and high-frequency noise to cleanly isolate the 
+     QRS complex.
+
+Step 3: Biometric Verification & Liveness Detection
+   - The isolated waveform is compared against stored user 
+     templates using Pearson Correlation Coefficient matching.
+   - If the correlation score meets the threshold, identity 
+     is verified offline with intrinsic liveness confirmation.
+
+============================================================
+4. RUNNING THE PROJECT (QUICK START)
+============================================================
+1. Connect the AD8232 sensor module and custom copper pipe 
+   electrodes to the ESP32.
+2. Flash the microcontroller firmware to the ESP32.
+3. Install the required Python libraries (e.g., NumPy, 
+   SciPy, PySerial).
+4. Run the Python security engine script, enroll a baseline 
+   ECG template, and test live verification.
+```[cite: 1]
+
+Ready to wrap up with **Cool Care Booking Platform** next?
