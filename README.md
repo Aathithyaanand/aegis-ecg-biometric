@@ -71,6 +71,8 @@ See [Hardware/BOM.md](Hardware/BOM.md) for the component list and pin-to-pin wir
 
 ## Getting Started (v1 Prototype)
 
+OS Requirement: Windows (uses Python's built-in winsound module for audio alerts)
+
 1. **Wire the hardware** according to [Hardware/BOM.md](Hardware/BOM.md) (power the AD8232 strictly from `3.3V`).
 2. **Flash the firmware:** Open `Firmware/aegis_adc_sample.ino` in the Arduino IDE, select your Arduino Uno board and COM port, and upload.
 3. **Install Python dependencies:**
