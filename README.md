@@ -8,7 +8,7 @@ A localized, edge-computing biometric authentication prototype that uses the hum
 
 ## System Architecture
 
-![A.E.G.I.S. System Block Diagram](Docs/Block_diagram.png)
+![A.E.G.I.S. System Block Diagram](Docs/block_diagram.png)
 
 **Pipeline:** `3-Lead ACR Copper Dry-Electrodes` → `AD8232 Biosensor` → `Arduino Uno ADC (Serial)` → `2nd-Order Butterworth Bandpass Filter (0.5–40 Hz)` → `Liveness Check (Std. Dev.)` → `Pearson Correlation Matching` → `Access Control & Local Logs`
 
