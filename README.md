@@ -61,7 +61,7 @@ aegis-ecg-biometric/
 | :---: | :---: |
 | ![Hardware Prototype](Assets/hardware_prototype.png) | ![Gripping Copper Electrode](Assets/gripping_copper%20_electrode.png) |
 
-| Separated Active RLD Configuration | Authentication GUI |
+| Separated Active RLD Configuration | Admin Enrollment GUI |
 | :---: | :---: |
 | ![Separated Active Right Leg Drive](Assets/separated_Active_Right_Leg_Drive%20%28RLD%29.png) | ![GUI Demo](Assets/gui_demo.png) |
 
